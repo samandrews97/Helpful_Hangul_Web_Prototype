@@ -1,5 +1,7 @@
 # Helpful Hangul Web
 
+# NOTE: This program was a prototype project with the intention of developing a greater understanding and experience with agentic programming.
+
 [![CI](https://github.com/samandrews97/Helpful_Hangul_Web/actions/workflows/ci.yml/badge.svg)](https://github.com/samandrews97/Helpful_Hangul_Web/actions/workflows/ci.yml)
 
 The React frontend for Helpful Hangul, a reference for Korean pronunciation. It lets you browse the 40 basic jamo (the letters of Hangul) and see how a final consonant changes sound depending on the consonant that follows it.
